@@ -1,0 +1,7 @@
+Copyright (c) 2026 MuseAI Capstone Team. All Rights Reserved.
+
+PROPRIETARY SHOWCASE & DOCUMENTATION NOTICE
+
+This repository contains architectural documentation, neural network specifications, evaluation benchmarks, and visual demonstrations for the MuseAI Graduation Project (Digital Egypt Pioneers Initiative - DEPI, Microsoft Machine Learning Engineer Track).
+
+No permission is granted to copy, reproduce, redistribute, modify, or create derivative works from the materials, architecture diagrams, or documentation in this repository for commercial or academic submission purposes without explicit written permission from the authors.
